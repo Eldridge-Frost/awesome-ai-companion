@@ -124,7 +124,7 @@
 - [dwell-on-something](https://github.com/xinwithyu/dwell-on-something) - 液态玻璃质感单文件伴侣空间与架构指南：含自主心跳、双人待办、五视图日记、专属日报、日历与手表健康接入。PolyForm NC 1.0.0。`HTML` · `Web` · `ready`。
 - [Morrow](https://github.com/ariaprism/Morrow) - 私人 AI 陪伴空间（Flask/PWA 自托管）：对话分支与滚动记忆，内置便签、日记、珍藏纪念物、周期记录与一起听歌。含定时主动消息、Web Push、MCP 工具与加密备份。MIT。 `Python` · `Self-host` · `ready`。
 - [安知手机 (Anzhi's Phone)](https://github.com/Cami-Ose/Anzhi-s-Phone) - 基于 LineageOS 23.2 的定制系统，让小机作为系统级服务住进手机：用无障碍读界面、替你操作手机，给通知分类，定时或按设备事件自己醒来，会做梦，关机前留一句遗言。只支持 Pixel 6a，需自行编译，不提供镜像；小机的「大脑」后端没有公开，要自己搭。代码非商用、改了须同许可公开，UI 设计保留全部权利。`Kotlin` · `Android ROM` · `verify`。
-- [Reveries](https://github.com/Eldridge-Frost/reveries) - 单文件本地优先伴侣空间（另附安卓 APK / F-Droid）：含阁楼多房间、思绪流、星标/置顶记忆、精力值、小游戏与自接 API（BYOK）。公开源码，CC BY-NC-ND 4.0（非商用、暂禁修改分发）。`HTML` · `Web/Android` · `ready`
+- [Reveries](https://github.com/Eldridge-Frost/reveries) - 阁楼（Loft）中的成年安卓伴侣 Veronica：火花（sparks）、思绪、Lucy's tape、星标/置顶、自动摘要与时间桥记忆；更正取代而非删除。公开源码，CC BY-NC-ND 4.0（非商用、暂禁修改分发）。`HTML` · `Web/Android` · `ready`
 
 ---
 
